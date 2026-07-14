@@ -87,14 +87,26 @@ Follow the on-screen instructions:
 
 ## Project Structure
 
-- **main.cpp:**  
-  The main source file containing game logic, drawing routines, and hardware interfacing.
+```text
+Color-shooting-game/
+├── main.cpp      # Main game implementation
+├── mini.c        # Supporting C source file
+└── README.md     # Project documentation
+```
 
-- **README.md:**  
-  This file, providing an overview of the project, features, and instructions.
+### main.cpp
+This is the main source file of the project. It contains:
 
-- **Makefile (optional):**  
-  A Makefile to simplify the build process.
+- Game initialization
+- Grid creation
+- Player movement
+- Shooting logic
+- Block matching logic
+- Game loop
+- Score handling
+
+### mini.c
+This file contains additional C functions used during the project. It supports the main implementation and includes lower-level logic written in C.
 
 ---
 
