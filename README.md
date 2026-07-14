@@ -1,6 +1,6 @@
-# Block Shooter
+# Color Shooting Game
 
-Block Shooter is a C++ game that features a brick-shooting mechanic on a grid-based playing field. This project is designed for systems with memory-mapped I/O, such as FPGA-based development boards that support VGA graphics and hardware key inputs. The game initializes a grid of colored bricks and challenges the player to shoot matching bricks to clear the board.
+Color shooting game is a C++ game that features a brick-shooting mechanic on a grid-based playing field. This project is designed for systems with memory-mapped I/O, such as FPGA-based development boards that support VGA graphics and hardware key inputs. The game initializes a grid of colored bricks and challenges the player to shoot matching bricks to clear the board.
 
 ---
 
