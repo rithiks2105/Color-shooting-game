@@ -89,12 +89,13 @@ Follow the on-screen instructions:
 
 ```text
 Color-shooting-game/
-├── main.cpp      # Main game implementation
-├── mini.c        # Supporting C source file
+├── main.cpp      # Main C++ implementation of the game
+├── mini.c        # C implementation for FPGA/VGA hardware
 └── README.md     # Project documentation
 ```
 
-### main.cpp
+### `main.cpp`
+
 This is the main source file of the project. It contains:
 
 - Game initialization
@@ -105,9 +106,21 @@ This is the main source file of the project. It contains:
 - Game loop
 - Score handling
 
-### mini.c
-This file contains additional C functions used during the project. It supports the main implementation and includes lower-level logic written in C.
+### `mini.c`
 
+Contains a C implementation of the Block Shooter game designed for an FPGA-based system.
+
+It includes:
+
+- VGA pixel drawing
+- Character display handling
+- Screen clearing
+- Colored block rendering
+- Hardware key input
+- Win and loss screens
+- Main menu handling
+
+The program communicates directly with memory-mapped VGA and hardware key addresses, so it is intended for an FPGA or embedded development board rather than a normal desktop environment.
 ---
 
 ## Customization & Further Development
